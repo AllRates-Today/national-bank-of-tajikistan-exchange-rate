@@ -32,46 +32,46 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-02 by National Bank of Tajikistan — 36 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-03 by National Bank of Tajikistan — 36 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | TJS | reference | 2.5314 |
-| AFN | TJS | reference | 0.13686 |
-| AMD | TJS | reference | 0.025937 |
-| AUD | TJS | reference | 6.1956 |
-| AZN | TJS | reference | 5.4697 |
-| BYN | TJS | reference | 3.0983 |
-| CAD | TJS | reference | 6.5207 |
-| CHF | TJS | reference | 11.0552 |
-| CNY | TJS | reference | 1.3948 |
-| DKK | TJS | reference | 1.3582 |
-| EUR | TJS | reference | 10.153 |
-| GBP | TJS | reference | 12.1569 |
-| GEL | TJS | reference | 3.5892 |
-| INR | TJS | reference | 0.10051 |
+| AED | TJS | reference | 2.5395 |
+| AFN | TJS | reference | 0.13731 |
+| AMD | TJS | reference | 0.026091 |
+| AUD | TJS | reference | 6.1915 |
+| AZN | TJS | reference | 5.4867 |
+| BYN | TJS | reference | 3.0783 |
+| CAD | TJS | reference | 6.5465 |
+| CHF | TJS | reference | 10.9889 |
+| CNY | TJS | reference | 1.3998 |
+| DKK | TJS | reference | 1.3564 |
+| EUR | TJS | reference | 10.1389 |
+| GBP | TJS | reference | 12.1564 |
+| GEL | TJS | reference | 3.6008 |
+| INR | TJS | reference | 0.10031 |
 | IRR | TJS | reference | 0.0000047 |
-| ISK | TJS | reference | 0.0739 |
-| JPY | TJS | reference | 0.05818 |
-| KGS | TJS | reference | 0.10633 |
-| KRW | TJS | reference | 0.007004 |
-| KWD | TJS | reference | 30.0728 |
-| KZT | TJS | reference | 0.02041 |
-| MDL | TJS | reference | 0.5033 |
-| MYR | TJS | reference | 2.2482 |
-| NOK | TJS | reference | 0.9499 |
-| PKR | TJS | reference | 0.03364 |
-| PLN | TJS | reference | 2.2845 |
-| RUB | TJS | reference | 0.112 |
-| SAR | TJS | reference | 2.4772 |
-| SEK | TJS | reference | 0.9065 |
-| SGD | TJS | reference | 7.2042 |
-| THB | TJS | reference | 0.2749 |
-| TMT | TJS | reference | 2.6567 |
-| TRY | TJS | reference | 0.1829 |
-| UAH | TJS | reference | 0.2062 |
-| USD | TJS | reference | 9.2985 |
-| UZS | TJS | reference | 0.000773 |
+| ISK | TJS | reference | 0.07391 |
+| JPY | TJS | reference | 0.05778 |
+| KGS | TJS | reference | 0.10666 |
+| KRW | TJS | reference | 0.007023 |
+| KWD | TJS | reference | 30.1467 |
+| KZT | TJS | reference | 0.02052 |
+| MDL | TJS | reference | 0.5055 |
+| MYR | TJS | reference | 2.2387 |
+| NOK | TJS | reference | 0.9509 |
+| PKR | TJS | reference | 0.03375 |
+| PLN | TJS | reference | 2.2934 |
+| RUB | TJS | reference | 0.1123 |
+| SAR | TJS | reference | 2.4851 |
+| SEK | TJS | reference | 0.9049 |
+| SGD | TJS | reference | 7.2076 |
+| THB | TJS | reference | 0.2739 |
+| TMT | TJS | reference | 2.665 |
+| TRY | TJS | reference | 0.1834 |
+| UAH | TJS | reference | 0.2061 |
+| USD | TJS | reference | 9.3274 |
+| UZS | TJS | reference | 0.000776 |
 
 </details>
 
