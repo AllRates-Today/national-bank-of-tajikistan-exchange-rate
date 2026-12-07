@@ -32,50 +32,74 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by National Bank of Tajikistan — 36 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-05 by National Bank of Tajikistan — 65 rates, first 60 shown. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | TJS | reference | 2.5383 |
-| AFN | TJS | reference | 0.13725 |
-| AMD | TJS | reference | 0.025898 |
-| AUD | TJS | reference | 6.1766 |
-| AZN | TJS | reference | 5.4842 |
-| BYN | TJS | reference | 3.082 |
-| CAD | TJS | reference | 6.5315 |
-| CHF | TJS | reference | 10.9955 |
-| CNY | TJS | reference | 1.4001 |
-| DKK | TJS | reference | 1.3518 |
-| EUR | TJS | reference | 10.1044 |
-| GBP | TJS | reference | 12.1088 |
-| GEL | TJS | reference | 3.599 |
-| INR | TJS | reference | 0.10028 |
+| AED | TJS | reference | 2.5343 |
+| AFN | TJS | reference | 0.13916 |
+| AMD | TJS | reference | 0.025714 |
+| ARS | TJS | reference | 0.0058 |
+| AUD | TJS | reference | 6.1148 |
+| AZN | TJS | reference | 5.4596 |
+| BGN | TJS | reference | 5.5901 |
+| BYN | TJS | reference | 3.049 |
+| CAD | TJS | reference | 6.5159 |
+| CHF | TJS | reference | 10.9038 |
+| CLP | TJS | reference | 0.008968 |
+| CNY | TJS | reference | 1.3955 |
+| COP | TJS | reference | 0.002639 |
+| CZK | TJS | reference | 0.41223 |
+| DKK | TJS | reference | 1.346 |
+| DZD | TJS | reference | 0.0667 |
+| EGP | TJS | reference | 0.1725 |
+| EUR | TJS | reference | 10.0607 |
+| GBP | TJS | reference | 12.0509 |
+| GEL | TJS | reference | 3.5543 |
+| HKD | TJS | reference | 1.1883 |
+| HUF | TJS | reference | 0.027206 |
+| IDR | TJS | reference | 0.0005056 |
+| ILS | TJS | reference | 2.8363 |
+| INR | TJS | reference | 0.10011 |
+| IQD | TJS | reference | 0.0061201 |
 | IRR | TJS | reference | 0.0000047 |
-| ISK | TJS | reference | 0.07366 |
-| JPY | TJS | reference | 0.05812 |
-| KGS | TJS | reference | 0.10661 |
-| KRW | TJS | reference | 0.007053 |
-| KWD | TJS | reference | 30.1182 |
-| KZT | TJS | reference | 0.02039 |
-| MDL | TJS | reference | 0.5032 |
-| MYR | TJS | reference | 2.2347 |
-| NOK | TJS | reference | 0.9468 |
-| PKR | TJS | reference | 0.03372 |
-| PLN | TJS | reference | 2.2774 |
-| RUB | TJS | reference | 0.1123 |
-| SAR | TJS | reference | 2.4838 |
-| SEK | TJS | reference | 0.9003 |
-| SGD | TJS | reference | 7.2071 |
-| THB | TJS | reference | 0.2755 |
-| TMT | TJS | reference | 2.6637 |
-| TRY | TJS | reference | 0.1832 |
-| UAH | TJS | reference | 0.206 |
-| USD | TJS | reference | 9.3231 |
-| UZS | TJS | reference | 0.000774 |
+| ISK | TJS | reference | 0.07334 |
+| JOD | TJS | reference | 13.1107 |
+| JPY | TJS | reference | 0.05779 |
+| KGS | TJS | reference | 0.10638 |
+| KRW | TJS | reference | 0.007043 |
+| KWD | TJS | reference | 30.0714 |
+| KZT | TJS | reference | 0.02029 |
+| LBP | TJS | reference | 0.000104 |
+| MDL | TJS | reference | 0.4946 |
+| MNT | TJS | reference | 0.002571 |
+| MXN | TJS | reference | 0.4684 |
+| MYR | TJS | reference | 2.2216 |
+| NGN | TJS | reference | 0.00682 |
+| NOK | TJS | reference | 0.9362 |
+| NPR | TJS | reference | 0.06257 |
+| NZD | TJS | reference | 5.0006 |
+| OMR | TJS | reference | 24.1763 |
+| PHP | TJS | reference | 0.14504 |
+| PKR | TJS | reference | 0.03368 |
+| PLN | TJS | reference | 2.2607 |
+| QAR | TJS | reference | 2.5517 |
+| RON | TJS | reference | 1.8796 |
+| RSD | TJS | reference | 0.08538 |
+| RUB | TJS | reference | 0.1119 |
+| SAR | TJS | reference | 2.4798 |
+| SEK | TJS | reference | 0.8949 |
+| SGD | TJS | reference | 7.1792 |
+| SYP | TJS | reference | 0.075989 |
+| THB | TJS | reference | 0.2733 |
+| TMT | TJS | reference | 2.6558 |
+| TND | TJS | reference | 3.0209 |
+| TRY | TJS | reference | 0.1825 |
+| TWD | TJS | reference | 0.28165 |
 
 </details>
 
-Source: [Official rates published by NBT, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/nbt/). Rates are as printed by the central bank; AllRatesToday is not affiliated with it.
+[Full table on the National Bank of Tajikistan rates page](https://allratestoday.com/central-bank-rates-api/nbt/) · Source: [Official rates published by NBT, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/nbt/). Rates are as printed by the central bank; AllRatesToday is not affiliated with it.
 <!-- daily-table:end -->
 
 ## 📦 Installation
